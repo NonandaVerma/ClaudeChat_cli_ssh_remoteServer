@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@theme {
+  --color-brand-light: #EAEFEF;
+  --color-brand-medium: #BFC9D1;
+  --color-brand-dark: #1e2930;   
+  --color-brand-slate: #2a3a45;   
+  --color-brand-orange: #FF9B51;
+  
+  --sidebar-width: 280px;
+
+  --color-ui-window-bg: var(--color-brand-slate); 
+  --color-ui-sidebar: var(--color-brand-dark);
+  --color-ui-bubble: #FFFFFF;
+  --color-ui-bubble-text: var(--color-brand-dark);
+  --color-ui-text-main: #FFFFFF;
+  --color-ui-border: rgba(255, 255, 255, 0.1);
+}
+
+
+.dark {
+  --color-ui-window-bg: var(--color-brand-dark);
+  --color-ui-sidebar: #151e24;
+  --color-ui-bubble: var(--color-brand-orange);
+  --color-ui-bubble-text: #FFFFFF;
+  --color-ui-text-main: var(--color-brand-orange);
+  --color-ui-border: rgba(255, 155, 81, 0.2);
+}
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    transition: background-color 0.3s ease;
+    background-color: var(--color-ui-window-bg);
+    color: var(--color-ui-text-main);
+    @apply antialiased;
+  }
+}
